@@ -1,0 +1,156 @@
+// assets/css/style.scss
+
+---
+---
+
+// Fonts
+$font-primary: 'Lato', sans-serif;
+$font-secondary: 'Merriweather', serif;
+
+// Colors
+$color-text: #333;
+$color-primary: #0056b3;
+$color-background: #fff;
+$color-border: #eee;
+$color-header-bg: #f8f9fa;
+
+// Basic reset and body styles
+body {
+    font-family: $font-primary;
+    line-height: 1.7;
+    color: $color-text;
+    background-color: $color-background;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+// Header and Profile
+header {
+    background: $color-header-bg;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    border: 1px solid $color-border;
+
+    h1 {
+        margin: 0;
+        a {
+            text-decoration: none;
+            color: $color-text;
+        }
+    }
+
+    .profile p {
+        margin: 0.5rem 0;
+        color: #555;
+    }
+
+    .contact-links a {
+        margin-right: 15px;
+        color: $color-primary;
+        text-decoration: none;
+        &:hover { text-decoration: underline; }
+    }
+}
+
+// Navigation
+nav {
+    margin-top: 1.5rem;
+    border-top: 1px solid $color-border;
+    padding-top: 1rem;
+    
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 20px;
+    }
+
+    a {
+        text-decoration: none;
+        color: $color-text;
+        font-weight: bold;
+        font-size: 1.1em;
+        padding-bottom: 5px;
+        &.active, &:hover {
+            color: $color-primary;
+            border-bottom: 2px solid $color-primary;
+        }
+    }
+}
+
+
+// Main Content
+main {
+    h2 {
+        font-family: $font-secondary;
+        border-bottom: 2px solid $color-border;
+        padding-bottom: 10px;
+        margin-top: 2rem;
+    }
+    a {
+        color: $color-primary;
+        text-decoration: none;
+        &:hover { text-decoration: underline; }
+    }
+}
+
+// Publications
+.publication {
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid $color-border;
+
+    &:last-child {
+        border-bottom: none;
+    }
+
+    h3 { margin-bottom: 0.5rem; }
+    p { margin: 0.2rem 0; }
+    
+    .links a {
+        margin-right: 10px;
+        font-weight: bold;
+    }
+}
+
+// Button
+.button {
+    display: inline-block;
+    background: $color-primary;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 1rem;
+
+    &:hover {
+        background: darken($color-primary, 10%);
+        text-decoration: none;
+        color: white;
+    }
+}
+
+// Footer
+footer {
+    text-align: center;
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid $color-border;
+    color: #777;
+}
+
+// Responsive design
+@media (max-width: 600px) {
+    body { padding: 10px; }
+    nav ul { flex-direction: column; gap: 10px; }
+    header { padding: 1.5rem; }
+}
